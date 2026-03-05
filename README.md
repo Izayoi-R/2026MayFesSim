@@ -5,13 +5,13 @@
 シミュレーションテーマごとにブランチを切って、そこで作業しましょう。
 
 ### 太陽系を作ろう
-作業ブランチは[こちら](hoge)
+作業ブランチは[こちら](https://github.com/Izayoi-R/2026MayFesSim/tree/solarsystem)
 
 ### 津波
-作業ブランチは[こちら](hoge)
+作業ブランチは[こちら](https://github.com/Izayoi-R/2026MayFesSim/tree/tsunami)
 
 ### 地震波
-作業ブランチは[こちら](hoge)
+作業ブランチは[こちら](https://github.com/Izayoi-R/2026MayFesSim/tree/seismic_wave)
 
 ### デイジーワールド
-作業ブランチは[こちら](hoge)
+作業ブランチは[こちら](https://github.com/Izayoi-R/2026MayFesSim/tree/daisyworld)
